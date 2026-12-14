@@ -3,4 +3,4 @@ class Client:
         self.id_client = id_client
         self.nom = nom
         self.email = email
-        self.article_achete = None# SUPPRESSION ACCIDENTELLE DE CODE
+        self.article_achete = None
